@@ -1,0 +1,14 @@
+{
+    "name": "nocustpay/nocustpay-for-paymenter",
+    "description": "Accept crypto payments in Paymenter through NoCustPay.",
+    "type": "library",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.3",
+        "nocustpay/nocustpay-php": "^1.0"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
